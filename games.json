@@ -78,6 +78,12 @@
         "scriptId": "e0eab6d61bda3f875f555c3e1335efe1"
     },
     {
+        "name": "Untitled Boxing Game",
+        "gameIds": [4730278139],
+        "patterns": ["untitled boxing game", "ubg"],
+        "scriptId": "ca64fe4c01f808dba33f55d7b19c7590"
+    },
+    {
         "name": "Blackhawk Rescue Mission 5",
         "gameIds": [1054526971],
         "patterns": ["blackhawk rescue mission 5", "brm5"],
