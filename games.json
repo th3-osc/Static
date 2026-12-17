@@ -24,12 +24,6 @@
         "scriptId": "d651b384eb6b9dadd5fa880d92964bd0"
     },
     {
-        "name": "Fight On A Baseplate",
-        "gameIds": [10372466625],
-        "patterns": ["fight on a baseplate"],
-        "scriptId": "6d6795f24939220077846e2dcd061899"
-    },
-    {
         "name": "Notoriety",
         "gameIds": [16680835],
         "patterns": ["notoriety"],
