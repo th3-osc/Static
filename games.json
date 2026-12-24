@@ -94,5 +94,11 @@
         "gameIds": [10781101887],
         "patterns": ["fias reworked", "fight in a school reworked"],
         "scriptId": "0d2d572f15c6f7cadf64487ba847b318"
+    },
+    {
+        "name": "Fist Fight Arena",
+        "gameIds": [10770911355],
+        "patterns": ["fist fight arena", "ffa"],
+        "scriptId": "0d2d572f15c6f7cadf64487ba847b318"
     }
 ]
